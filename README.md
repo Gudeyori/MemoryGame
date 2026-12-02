@@ -6,7 +6,7 @@ A classic tile-matching Memory game built using **C++** and the **raylib** graph
 
 Flip tiles two at a time to find matching pairs. If the two tiles match, they stay face-up. If they don't, they flip back over after a short delay. Match every pair to clear the board!
 
-
+<img width="1188" height="1188" alt="MemoryBoi" src="https://github.com/user-attachments/assets/3d086491-1dcd-40de-a162-87dd5dc37703" />
 
 The game features a resizable grid, an image mode and a number mode, mouse controls, and instant restart.
 
